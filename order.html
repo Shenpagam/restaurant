@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Delos_Dining</title>
+    <!-- font awesome link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Bootstrap -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Great+Vibes&family=Roboto+Slab:wght@100..900&family=Satisfy&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- External Style -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="about-body">
+    <div class="home-about mt-4 mx-5 mb-4">
+      <!-- Navbar -->
+      <nav
+        class="navbar navbar-expand-lg rounded-pill"
+        style="background-color: #e6bd55"
+      >
+        <div class="container container-nav">
+          <a class="navbar-brand text-black" href="index.html"
+            ><i class="fa-solid fa-utensils text-black"></i> Delos Dining.</a
+          >
+          <button
+            class="navbar-toggler border border-light"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <span class="navbar-toggler-icon text-black"></span>
+          </button>
+          <div class="collapse navbar-collapse text-black" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link active text-black" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-black" href="about.html">This Is Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-black" href="menu.html">Menu</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-light" href="order.html"
+                  >Online Order</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Special Offer Section starts -->
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="https://pimwp.s3-accelerate.amazonaws.com/2025/02/Chinese-Wok-Valentines-day-Offer.jpg"
+            class="d-block"
+            alt="img3"
+          />
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://img.freepik.com/free-psd/modern-instagram-posts-template-breakfast-restaurant_23-2148351346.jpg?semt=ais_items_boosted&w=740"
+            class="d-block"
+            alt="img1"
+          />
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://img.freepik.com/free-psd/delicious-food-restaurant-instagram-stories_23-2151063693.jpg?semt=ais_hybrid&w=740"
+            class="d-block"
+            alt="img2"
+          />
+        </div>
+      </div>
+
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExample"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExample"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <!-- end of special offer section -->
+
+    <!-- Form for order -->
+     <div class="container mt-5 mb-5">
+  <div class="card p-4 shadow-sm rounded-4 bg-light bg-opacity-25">
+    <h3 class="text-center mb-3 order-head">Order Now</h3>
+
+    <form>
+      <div class="mb-2">
+        <input type="text" class="form-control" placeholder="Your Name" required />
+      </div>
+
+      <div class="mb-2">
+        <input type="tel" class="form-control" placeholder="Phone Number" required />
+      </div>
+
+      <div class="mb-2">
+        <select class="form-select" required>
+          <option selected disabled>Choose Item</option>
+          <option>Pizza</option>
+          <option>Burger</option>
+          <option>Fried Rice</option>
+        </select>
+      </div>
+
+      <div class="mb-2">
+        <input type="number" class="form-control" placeholder="Quantity" value="1" min="1" required />
+      </div>
+
+      <div class="mb-2">
+        <textarea class="form-control" rows="2" placeholder="Address" required></textarea>
+      </div>
+
+      <div class="d-grid">
+        <button type="submit" class="btn btn-warning">Place Order</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- end of order form -->
+    <!-- Testimonials start -->
+    <section class="py-5 container-test p-2 text-dark">
+      <div class="container">
+        <h2 class="text-center mb-5 display-5 text-center fw-medium text-black">
+          What Our Customers Say
+        </h2>
+        <div class="row g-4">
+          <!-- Testimonial 1 -->
+          <div class="col-md-4">
+            <div class="card shadow-sm h-100 bg-white text-dark">
+              <div class="card-body container-test-div">
+                <p class="card-text">
+                  "Absolutely loved the sambar rice! The flavors were so
+                  authentic and comforting. Fast delivery too!"
+                </p>
+                <h6 class="mt-3 mb-0">Priya S.</h6>
+                <small class="text-muted">Regular Customer</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="col-md-4">
+            <div class="card shadow-sm h-100 bg-white text-dark">
+              <div class="card-body container-test-div">
+                <p class="card-text">
+                  "One of the best dining experiences! The food was fresh, and
+                  the delivery was on time. Highly recommend."
+                </p>
+                <h6 class="mt-3 mb-0">Rahul K.</h6>
+                <small class="text-muted">Food Blogger</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="col-md-4">
+            <div class="card shadow-sm h-100 bg-white text-dark">
+              <div class="card-body container-test-div">
+                <p class="card-text">
+                  "Great taste and excellent packaging. It felt like home-cooked
+                  food. Will definitely order again."
+                </p>
+                <h6 class="mt-3 mb-0">Meena R.</h6>
+                <small class="text-muted">First-time Customer</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end of Testimonials -->
+
+    <!-- Footer section starts -->
+    <div class="container-footer bg-black container-fluid">
+      <footer class="py-1">
+        <div class="row pt-5 d-flex justify-content-evenly">
+          <div class="col-6 col-md-2 mb-3">
+            <h5 class="text-center fs-1">Connect</h5>
+            <p class="text-left pt-5 d-flex text-white">
+              <i class="fa-brands fa-instagram fs-4 px-3"></i>
+              __delos_dining_.
+            </p>
+            <p class="text-left d-flex pt-3 text-white">
+              <i class="fa-brands fa-square-facebook px-3 fs-4"></i>
+              delos_Dining
+            </p>
+          </div>
+          <div class="col-6 col-md-2 mb-3">
+            <h5 class="text-center fs-1">Visit</h5>
+            <p class="text-white pt-5">Mon - Fri: 11am - 10pm</p>
+            <p class="text-white pt-2">Sat - Sun: 11am - 12pm</p>
+            <p class="text-white pt-2">
+              500 Terry Francine Street San Francisco, CA 94158
+            </p>
+          </div>
+          <div
+            class="col-md-3 offset-md-1 text-center d-flex flex-column align-items-center"
+          >
+            <h5 class="fs-1">Join Us</h5>
+            <p class="text-white pt-5">
+              Subscribe to our newsletter <br />
+              for updates and deals
+            </p>
+            <div class="d-flex flex-sm-column gap-3">
+              <form>
+                <div class="mb-2">
+                  <label for="exampleInputEmail1" class="form-label"
+                    >Email address</label
+                  >
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="exampleInputEmail1"
+                    aria-describedby="emailHelp"
+                  />
+                </div>
+                <button
+                  type="submit"
+                  class="btn btn-primary mb-3 w-50 border-0 text-white btn rounded-0"
+                >
+                  Submit
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+        <div
+          class="d-flex flex-column flex-sm-row justify-content-center my-1 border-top"
+        >
+          <p class="pt-3 text-center">
+            © 2025 Company, Inc. All rights reserved.
+          </p>
+        </div>
+      </footer>
+    </div>
+    <!-- end of Footer section -->
+
+    <!-- script js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
